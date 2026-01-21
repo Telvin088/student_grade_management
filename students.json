@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Telvin Maina",
+    "course": "Information Technology",
+    "marks": 83,
+    "grade": "A"
+  },
+  {
+    "name": "Isaac Etyang",
+    "course": "Business Management",
+    "marks": 92,
+    "grade": "A"
+  }
+]
